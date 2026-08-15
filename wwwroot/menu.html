@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Menu — Asian Food Restaurant</title>
+<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<section class="section container">
+  <div class="menu-layout">
+    <aside class="menu-sidebar">
+      <h4>Categories</h4>
+      <div id="category-links">
+        <div class="spinner-wrap"><span class="spinner"></span></div>
+      </div>
+    </aside>
+
+    <div>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Full Menu</p>
+          <h2 id="menu-heading">Our Menu</h2>
+        </div>
+      </div>
+
+      <div class="menu-toolbar">
+        <input type="search" class="search-input" id="search-input" placeholder="Search food..." />
+        <select class="sort-select" id="sort-select">
+          <option value="">Default Sort</option>
+          <option value="price_asc">Price: Low to High</option>
+          <option value="price_desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
+      <div class="food-grid" id="menu-grid">
+        <div class="spinner-wrap"><span class="spinner"></span> Loading menu…</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="/js/ui.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/food-card.js"></script>
+<script src="/js/menu.js"></script>
+</body>
+</html>

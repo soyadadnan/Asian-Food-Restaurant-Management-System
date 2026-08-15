@@ -1,0 +1,11 @@
+[
+  { "name": "Sushi Set", "description": "Assorted fresh nigiri and maki rolls.", "price": 12.99, "categoryName": "Japanese", "imageUrl": "/images/sushi-set.jpg", "rating": 4.5, "ratingCount": 120 },
+  { "name": "Ramen Bowl", "description": "Rich tonkotsu broth with noodles, egg and pork belly.", "price": 10.99, "categoryName": "Japanese", "imageUrl": "/images/ramen-bowl.jpg", "rating": 4.6, "ratingCount": 310 },
+  { "name": "Pad Thai", "description": "Stir-fried rice noodles with shrimp, egg, peanuts.", "price": 9.99, "categoryName": "Thai", "imageUrl": "/images/pad-thai.jpg", "rating": 4.4, "ratingCount": 90 },
+  { "name": "Korean BBQ", "description": "Grilled marinated beef short ribs.", "price": 13.99, "categoryName": "Korean", "imageUrl": "/images/korean-bbq.jpg", "rating": 4.5, "ratingCount": 145 },
+  { "name": "Kung Pao Chicken", "description": "Spicy stir-fried chicken with peanuts and chili.", "price": 11.99, "categoryName": "Chinese", "imageUrl": "/images/kung-pao-chicken.jpg", "rating": 4.3, "ratingCount": 88 },
+  { "name": "Thai Green Curry", "description": "Coconut curry with vegetables and chicken.", "price": 10.99, "categoryName": "Thai", "imageUrl": "/images/thai-green-curry.jpg", "rating": 4.5, "ratingCount": 75 },
+  { "name": "Bibimbap", "description": "Mixed rice bowl with vegetables, beef, and fried egg.", "price": 11.99, "categoryName": "Korean", "imageUrl": "/images/bibimbap.jpg", "rating": 4.5, "ratingCount": 132 },
+  { "name": "Dim Sum Set", "description": "Steamed assorted dumplings.", "price": 8.99, "categoryName": "Chinese", "imageUrl": "/images/dim-sum-set.jpg", "rating": 4.3, "ratingCount": 60 },
+  { "name": "Mochi Ice Cream", "description": "Soft rice cake filled with ice cream.", "price": 6.99, "categoryName": "Dessert", "imageUrl": "/images/mochi-ice-cream.jpg", "rating": 4.5, "ratingCount": 210 }
+]

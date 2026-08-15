@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Table Reservation — Asian Food Restaurant</title>
+<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<section class="reservation-hero">
+  <div class="container" style="text-align:center;">
+    <p class="eyebrow" style="color:#f4a; color:#ff8f87;">Book ahead</p>
+    <h1 style="margin: 6px 0 0;">Table Reservation</h1>
+  </div>
+</section>
+
+<section class="section container">
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items:flex-start;">
+    <div class="list-card">
+      <h3 style="margin-top:0;">Reserve Your Table</h3>
+      <div class="field-row">
+        <div class="field"><label>Full Name</label><input id="r-name" /></div>
+        <div class="field"><label>Phone Number</label><input id="r-phone" placeholder="+880 1XXX-XXXXXX" /></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Date</label><input type="date" id="r-date" /></div>
+        <div class="field"><label>Time</label><input type="time" id="r-time" /></div>
+      </div>
+      <div class="field"><label>Number of Guests</label><input type="number" id="r-guests" min="1" max="50" value="2" /></div>
+      <div class="field"><label>Special Request (optional)</label><textarea id="r-request" rows="2" placeholder="Window seat preferred"></textarea></div>
+      <button class="btn btn-primary btn-block" id="reserve-btn">Book Table</button>
+    </div>
+
+    <div>
+      <h3 style="margin-top:0;">My Reservations</h3>
+      <div id="reservation-list">
+        <div class="spinner-wrap"><span class="spinner"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="/js/ui.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/reservation.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Manage Coupons — Admin</title>
+<link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+
+<div class="modal-overlay" id="coupon-modal">
+  <div class="modal-box">
+    <h3 id="coupon-modal-title">Add Coupon</h3>
+    <input type="hidden" id="coupon-id" />
+    <div class="field"><label>Code</label><input id="coupon-code" placeholder="e.g. WELCOME10" style="text-transform:uppercase;" /></div>
+    <div class="field-row">
+      <div class="field">
+        <label>Discount Type</label>
+        <select id="coupon-type">
+          <option value="Percentage">Percentage (%)</option>
+          <option value="Fixed">Fixed Amount ($)</option>
+        </select>
+      </div>
+      <div class="field"><label>Discount Value</label><input type="number" step="0.01" id="coupon-value" /></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Min Order Amount</label><input type="number" step="0.01" id="coupon-min" value="0" /></div>
+      <div class="field"><label>Expiry Date (optional)</label><input type="date" id="coupon-expiry" /></div>
+    </div>
+    <div class="checkbox-row field">
+      <input type="checkbox" id="coupon-active" checked />
+      <label for="coupon-active" style="margin:0;">Active</label>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('coupon-modal')">Cancel</button>
+      <button class="btn btn-primary" id="save-coupon-btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="/js/ui.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/admin/admin-layout.js"></script>
+<script src="/js/admin/coupons.js"></script>
+</body>
+</html>

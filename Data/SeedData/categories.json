@@ -1,0 +1,9 @@
+[
+  { "name": "Japanese", "iconName": "japanese", "displayOrder": 1 },
+  { "name": "Chinese", "iconName": "chinese", "displayOrder": 2 },
+  { "name": "Thai", "iconName": "thai", "displayOrder": 3 },
+  { "name": "Korean", "iconName": "korean", "displayOrder": 4 },
+  { "name": "Vegetarian", "iconName": "vegetarian", "displayOrder": 5 },
+  { "name": "Dessert", "iconName": "dessert", "displayOrder": 6 },
+  { "name": "Beverages", "iconName": "beverages", "displayOrder": 7 }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Track Order — Asian Food Restaurant</title>
+<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<section class="section container" style="max-width: 760px;">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Where's my food?</p>
+      <h2>Track Order</h2>
+    </div>
+  </div>
+
+  <div class="list-card" style="display:flex; gap:10px;">
+    <input type="text" id="order-number-input" placeholder="Enter order number e.g. ORD1234567" style="flex:1; padding:12px 14px; border-radius:10px; border:1px solid var(--gray-300);" />
+    <button class="btn btn-primary" id="track-btn">Track</button>
+  </div>
+
+  <div id="track-result"></div>
+</section>
+
+<script src="/js/ui.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/track.js"></script>
+</body>
+</html>

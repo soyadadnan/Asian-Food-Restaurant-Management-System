@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Manage Menu Items — Admin</title>
+<link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+
+<div class="modal-overlay" id="item-modal">
+  <div class="modal-box">
+    <h3 id="item-modal-title">Add Menu Item</h3>
+    <input type="hidden" id="item-id" />
+    <div class="field"><label>Name</label><input id="item-name" placeholder="e.g. Ramen Bowl" /></div>
+    <div class="field"><label>Description</label><textarea id="item-desc" rows="2"></textarea></div>
+    <div class="field-row">
+      <div class="field"><label>Price ($)</label><input type="number" step="0.01" id="item-price" /></div>
+      <div class="field"><label>Category</label><select id="item-category"></select></div>
+    </div>
+    <div class="field"><label>Image URL (optional)</label><input id="item-image" placeholder="/images/ramen.jpg" /></div>
+    <div class="checkbox-row field">
+      <input type="checkbox" id="item-available" checked />
+      <label for="item-available" style="margin:0;">Available on menu</label>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('item-modal')">Cancel</button>
+      <button class="btn btn-primary" id="save-item-btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="/js/ui.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/admin/admin-layout.js"></script>
+<script src="/js/admin/menu-items.js"></script>
+</body>
+</html>
